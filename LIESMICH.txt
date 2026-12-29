@@ -1,0 +1,64 @@
+WENNS FEST-RECHNER – WEB-APP FÜR IPHONE UND ANDROID
+
+Diese Dateien sind für eine eigene GitHub-Pages-Webadresse vorbereitet.
+Die Web-App ist noch nicht veröffentlicht.
+
+1. ZIP entpacken.
+2. Auf https://github.com/new ein neues Repository erstellen:
+   Repository name: festrechner
+   Sichtbarkeit: Public
+   Optional „Add a README file“ aktivieren, dann „Create repository“.
+3. Im Repository „Add file“ > „Upload files“ öffnen.
+   Alle ENTPACKTEN Dateien dieses Pakets hochladen und „Commit changes“ wählen.
+   index.html muss direkt im Hauptverzeichnis liegen, nicht in einem Unterordner.
+   Die ZIP-Datei selbst nicht hochladen.
+4. „Settings“ > „Pages“ öffnen.
+   Bei Source „Deploy from a branch“ wählen.
+   Branch „main“ und Ordner „/(root)“ auswählen, dann „Save“.
+5. Warten, bis GitHub den Link zur veröffentlichten Seite anzeigt.
+   Die Adresse endet normalerweise auf /festrechner/.
+   Erstveröffentlichung kann einige Minuten dauern.
+
+AM IPHONE EINRICHTEN
+Den veröffentlichten Link mit Internet in Safari öffnen.
+Im Teilen-Menü „Zum Home-Bildschirm“ wählen.
+Wenn angeboten, „Als Web-App öffnen“ einschalten und „Hinzufügen“ wählen.
+Danach den Rechner über das neue Symbol öffnen und mit Internet auf
+„Offline bereit“ warten. Artikel direkt in dieser Home-Bildschirm-Version
+anlegen oder eine vorhandene JSON-Artikelsicherung laden.
+
+OFFLINE TESTEN
+Nach „Offline bereit“ den Flugmodus einschalten.
+Die App schließen, über das Symbol erneut öffnen und eine Summe berechnen.
+Den Test auf jedem Gerät einmal durchführen, bevor die App beim Fest gebraucht wird.
+
+DATEN UND SICHERUNG
+Jedes Gerät verwaltet seine Artikel und Preise unabhängig.
+Es gibt kein Konto für die Benutzer und keine zentrale Datenbank.
+Die Artikeldaten werden nicht automatisch an GitHub übertragen.
+Zum Sichern unter „Artikel“ > „Artikel sichern“ die Datei speichern
+(am iPhone im Teilen-Menü „In Dateien sichern“).
+Löschen der Website-Daten entfernt die lokale Liste. Auch das Betriebssystem
+kann lokale Webdaten entfernen. Daher eine JSON-Sicherung aufbewahren.
+Die Android-App und die Web-App teilen ihre Daten nicht automatisch.
+Sicherungen aus unserer Android-App können hier importiert werden.
+
+VERÖFFENTLICHTE DATEIEN
+Dieses Paket enthält ausschließlich Web-App-Dateien, Logo und diese Anleitung.
+Keinen Android-Signaturschlüssel, keine Passwörter und keine Kundendaten.
+Die App-Dateien und das Logo sind über GitHub Pages öffentlich zugänglich.
+Das Android-Projektarchiv aus unserem Chat NICHT öffentlich hochladen.
+GitHub kann beim Aufruf technische Zugriffsdaten protokollieren.
+
+PRÜFUNG
+JavaScript-Syntax und Manifest geprüft.
+Offline-Installation, Dateien, Cache-Antworten, Start im Projekt-Unterordner,
+Versionsbereinigung und Offline-Bereitschaft im Service-Worker-Laufzeittest geprüft.
+Artikelverwaltung, Summen, Rückgeld, Speicherung und Dateifreigabe per DOM-Test geprüft.
+Kein echter Safari-/iPhone-Gerätetest durchgeführt.
+
+SPÄTERE UPDATES
+Bei Änderungen an App-Dateien VERSION in sw.js erhöhen.
+Danach die geänderten Dateien wieder hochladen. Für die Aktivierung eines
+Updates alle offenen Fenster dieser Web-App schließen und erneut öffnen.
+Die Artikelliste liegt unabhängig vom Offline-Dateicache im lokalen Speicher.
